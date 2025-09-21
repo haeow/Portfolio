@@ -1,5 +1,5 @@
 # Portfolio
-📂 AI 학부생 포트폴리오 (Template)
+📂 AI 학부생 포트폴리오
 👤 Profile
 
 이름: 김아름
